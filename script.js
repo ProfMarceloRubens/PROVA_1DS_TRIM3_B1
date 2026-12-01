@@ -72,7 +72,7 @@ const studentList = [
 ];
 
 // ==========================================
-// 3A. BANCO DE 30 QUESTÕES ORIGINAL (PROVA 1 & RECUPERAÇÃO)
+// 3A. BANCO DE 30 QUESTÕES ORIGINAL (PROVA 1 & RECUPERAÇÃO 1)
 // ==========================================
 const questionBankP1 = [
   { id: 1, text: "Qual será a saída do comando 1 == '1' no console do JavaScript?", options: ["true", "false", "undefined", "TypeError"], answer: "true" },
@@ -108,7 +108,7 @@ const questionBankP1 = [
 ];
 
 // ==========================================
-// 3B. NOVO BANCO DE 30 QUESTÕES (PROVA 2 - AULAS 09, 10, 11 E JS GERAL)
+// 3B. BANCO DE 30 QUESTÕES (PROVA 2 - AULAS 09, 10, 11 E JS GERAL)
 // ==========================================
 const questionBankP2 = [
   { id: 101, text: "No JavaScript, por que a expressão 5 == '5' retorna true?", options: ["Porque o JS converte automaticamente a string para número antes de comparar", "Porque '5' e 5 ocupam o mesmo espaço na memória física", "Porque o operador == ignora qualquer tipo de erro de sintaxe", "Porque números e textos são idênticos em todas as linguagens"], answer: "Porque o JS converte automaticamente a string para número antes de comparar" },
@@ -143,12 +143,416 @@ const questionBankP2 = [
   { id: 130, text: "Qual das opções representa uma declaração válida de variável em JavaScript?", options: ["var idade = 16;", "var 1idade = 16;", "var idade aluno = 16;", "16 = var idade;"], answer: "var idade = 16;" }
 ];
 
+// ==========================================
+// 3C. BANCO PODEROSO DE 50 QUESTÕES INÉDITAS — RECUPERAÇÃO PROVA 2 (25 SORTEADAS)
+// ==========================================
+const questionBankRecP2 = [
+  // --- BLOCO 1: OPERADORES RELACIONAIS, COERÇÃO E CONSOLE (1 a 14) ---
+  {
+    id: 201,
+    text: "No Console do Google Chrome, qual será o retorno exato da expressão booleana: 12 >= 12",
+    options: ["true", "false", "12", "SyntaxError"],
+    answer: "true"
+  },
+  {
+    id: 202,
+    text: "Qual será a saída no Console do navegador ao avaliar a desigualdade: '10' != 10",
+    options: ["false", "true", "10", "undefined"],
+    answer: "false"
+  },
+  {
+    id: 203,
+    text: "Por que a expressão 0 == '0' retorna true em JavaScript?",
+    options: [
+      "Porque o operador '==' converte os tipos automaticamente (coerção de tipo) antes de comparar os valores.",
+      "Porque o zero é ignorado pelo interpretador do Chrome.",
+      "Porque strings com um único caractere são tratadas como números.",
+      "Porque '=' e '==' fazem a mesma operação."
+    ],
+    answer: "Porque o operador '==' converte os tipos automaticamente (coerção de tipo) antes de comparar os valores."
+  },
+  {
+    id: 204,
+    text: "Ao comparar textos em ordem alfabética (tabela Unicode/ASCII) no Console do JS, qual será o resultado de: 'maria' > 'ana'",
+    options: ["true", "false", "NaN", "TypeError"],
+    answer: "true"
+  },
+  {
+    id: 205,
+    text: "Qual será a saída no Console do navegador ao executar: 'g' < 'd'",
+    options: ["false", "true", "g", "d"],
+    answer: "false"
+  },
+  {
+    id: 206,
+    code: "var a = 8;\nvar b = 12;\nconsole.log(a != b);",
+    text: "O que aparecerá na aba Console ao rodar esse trecho?",
+    options: ["true", "false", "8", "12"],
+    answer: "true"
+  },
+  {
+    id: 207,
+    code: "var pontos = 100;\nvar meta = 100;\nconsole.log(pontos < meta);",
+    text: "Qual será o resultado impresso no console?",
+    options: ["false", "true", "100", "undefined"],
+    answer: "false"
+  },
+  {
+    id: 208,
+    text: "Qual operador relacional deve ser usado para verificar se a idade de um usuário é no máximo 17 anos?",
+    options: ["idade <= 17", "idade >= 17", "idade == 17", "idade != 17"],
+    answer: "idade <= 17"
+  },
+  {
+    id: 209,
+    code: "var x = 5;\nvar y = (x == 10);\nconsole.log(y);",
+    text: "Qual valor booleano será armazenado na variável 'y' e exibido no console?",
+    options: ["false", "true", "10", "5"],
+    answer: "false"
+  },
+  {
+    id: 210,
+    text: "Qual erro lógico ocorre se um estudante escrever `if (senha = '2112')` em vez de `if (senha == '2112')`?",
+    options: [
+      "Ele estará atribuindo '2112' à variável 'senha' em vez de comparar, fazendo o teste sempre resultar verdadeiro.",
+      "O navegador fechará a aba imediatamente.",
+      "A senha será apagada da memória RAM.",
+      "Nenhum erro, pois '=' e '==' são idênticos dentro do 'if'."
+    ],
+    answer: "Ele estará atribuindo '2112' à variável 'senha' em vez de comparar, fazendo o teste sempre resultar verdadeiro."
+  },
+  {
+    id: 211,
+    text: "Qual atalho de teclado abre diretamente o painel DevTools na aba Console do Google Chrome no Windows/Linux?",
+    options: ["Ctrl + Shift + J", "Ctrl + Shift + N", "Ctrl + S", "Alt + Tab"],
+    answer: "Ctrl + Shift + J"
+  },
+  {
+    id: 212,
+    code: "console.log(25 >= 30);",
+    text: "Qual o retorno exibido no Console?",
+    options: ["false", "true", "25", "30"],
+    answer: "false"
+  },
+  {
+    id: 213,
+    text: "Qual expressão verifica corretamente se uma variável `numero` é diferente de zero?",
+    options: ["numero != 0", "numero =! 0", "numero == 0", "numero <> 0"],
+    answer: "numero != 0"
+  },
+  {
+    id: 214,
+    code: "var letra1 = 'z';\nvar letra2 = 'm';\nconsole.log(letra1 > letra2);",
+    text: "Qual será o resultado impresso no console?",
+    options: ["true", "false", "z", "m"],
+    answer: "true"
+  },
+
+  // --- BLOCO 2: INTEGRAÇÃO HTML + DOM + PARSEINT + EVENTOS (15 a 28) ---
+  {
+    id: 215,
+    code: "<input type=\"text\" id=\"campoNome\">\n<button onclick=\"saudar()\">Enviar</button>",
+    text: "Dentro da função `saudar()`, qual comando captura o texto digitado pelo usuário no campo acima?",
+    options: [
+      "document.getElementById('campoNome').value",
+      "document.getElementById('campoNome').text",
+      "document.getValue('campoNome')",
+      "campoNome.innerHTML"
+    ],
+    answer: "document.getElementById('campoNome').value"
+  },
+  {
+    id: 216,
+    code: "var n1 = document.getElementById('num1').value;\nvar n2 = document.getElementById('num2').value;\nalert(n1 + n2);",
+    text: "Se o usuário digitar 4 no primeiro input e 6 no segundo, o que o `alert` exibirá sem o uso de `parseInt()`?",
+    options: ["46", "10", "24", "NaN"],
+    answer: "46"
+  },
+  {
+    id: 217,
+    text: "Qual função nativa do JavaScript converte a string `'42'` capturada de um `<input>` no número inteiro `42`?",
+    options: ["parseInt('42')", "alert('42')", "String(42)", "document.write('42')"],
+    answer: "parseInt('42')"
+  },
+  {
+    id: 218,
+    code: "<input type=\"password\" id=\"senhaUsuario\">",
+    text: "Qual é o efeito visual do atributo `type=\"password\"` nesse elemento HTML?",
+    options: [
+      "Oculta os caracteres digitados exibindo bolinhas ou asteriscos na tela.",
+      "Criptografa automaticamente o arquivo HTML no servidor.",
+      "Bloqueia a digitação de números no campo.",
+      "Envia a senha por e-mail para o administrador."
+    ],
+    answer: "Oculta os caracteres digitados exibindo bolinhas ou asteriscos na tela."
+  },
+  {
+    id: 219,
+    text: "Em uma página HTML, qual atributo do botão executa a função `verificar()` no momento em que o usuário clica nele?",
+    options: ["onclick=\"verificar()\"", "onpress=\"verificar()\"", "onload=\"verificar()\"", "href=\"verificar()\""],
+    answer: "onclick=\"verificar()\""
+  },
+  {
+    id: 220,
+    code: "var anos = 12;\nalert('Faltam ' + anos + ' anos para você se aposentar!');",
+    text: "Qual mensagem exata aparecerá na janela de alerta?",
+    options: [
+      "Faltam 12 anos para você se aposentar!",
+      "Faltam anos anos para você se aposentar!",
+      "Faltam + 12 + anos para você se aposentar!",
+      "12"
+    ],
+    answer: "Faltam 12 anos para você se aposentar!"
+  },
+  {
+    id: 221,
+    text: "Por que o atributo `id` de um `<input>` deve ser único na página HTML?",
+    options: [
+      "Para que `document.getElementById(...)` localize exatamente o campo desejado sem ambiguidade.",
+      "Porque o navegador não abre páginas com dois inputs.",
+      "Para deixar a borda do campo vermelha.",
+      "Para dispensar o uso da tag `<script>`."
+    ],
+    answer: "Para que `document.getElementById(...)` localize exatamente o campo desejado sem ambiguidade."
+  },
+  {
+    id: 222,
+    code: "var valorTexto = '25';\nvar idade = parseInt(valorTexto);\nvar resultado = idade + 5;",
+    text: "Qual será o valor final da variável `resultado`?",
+    options: ["30", "255", "25", "NaN"],
+    answer: "30"
+  },
+  {
+    id: 223,
+    text: "Onde o código JavaScript interno de uma página simples deve ser escrito no documento HTML?",
+    options: ["Dentro das tags <script> ... </script>", "Dentro das tags <style> ... </style>", "Dentro da tag <title> ... </title>", "Dentro de um comentário <!-- ... -->"],
+    answer: "Dentro das tags <script> ... </script>"
+  },
+  {
+    id: 224,
+    code: "function mostrarMensagem() {\n  alert('Bem-vindo!');\n}",
+    text: "O que acontece se você declarar essa função no `<script>`, mas NÃO chamá-la em nenhum evento (como `onclick`) nem no código?",
+    options: [
+      "A função fica definida na memória, mas o alerta não é exibido até que ela seja invocada.",
+      "O alerta aparece 3 vezes ao carregar a página.",
+      "O navegador exibe um erro fatal de sintaxe.",
+      "A página fica totalmente em branco."
+    ],
+    answer: "A função fica definida na memória, mas o alerta não é exibido até que ela seja invocada."
+  },
+  {
+    id: 225,
+    text: "Qual método exibe uma mensagem discreta apenas na aba Console do desenvolvedor, sem interromper o usuário com uma janela pop-up?",
+    options: ["console.log()", "alert()", "confirm()", "prompt()"],
+    answer: "console.log()"
+  },
+  {
+    id: 226,
+    code: "var preco = '15';\nvar qtd = 2;\nconsole.log(parseInt(preco) * qtd);",
+    text: "O que será exibido no console?",
+    options: ["30", "152", "17", "NaN"],
+    answer: "30"
+  },
+  {
+    id: 227,
+    text: "Qual caractere delimita o início e o fim do corpo de instruções de uma `function` ou de um bloco `if` em JavaScript?",
+    options: ["Chaves { }", "Parênteses ( )", "Colchetes [ ]", "Barras / /"],
+    answer: "Chaves { }"
+  },
+  {
+    id: 228,
+    code: "var nome = 'Ana';\nnome = 'Beatriz';\nalert(nome);",
+    text: "Qual nome será exibido no alerta?",
+    options: ["Beatriz", "Ana", "Ana Beatriz", "undefined"],
+    answer: "Beatriz"
+  },
+
+  // --- BLOCO 3: ESTRUTURAS CONDICIONAIS SIMPLES E COMPOSTAS (29 a 39) ---
+  {
+    id: 229,
+    code: "var idade = parseInt(document.getElementById('idade').value);\nif (idade >= 65) {\n  alert('Já pode se aposentar!');\n} else {\n  var faltam = 65 - idade;\n  alert('Faltam ' + faltam + ' anos.');\n}",
+    text: "No exercício da aposentadoria (Aula 10), se o usuário digitar 65, qual alerta será exibido?",
+    options: ["Já pode se aposentar!", "Faltam 0 anos.", "Faltam 65 anos.", "Nenhum alerta."],
+    answer: "Já pode se aposentar!"
+  },
+  {
+    id: 230,
+    code: "var idade = 42;\nif (idade >= 65) {\n  alert('Aposentado');\n} else {\n  var faltam = 65 - idade;\n  alert('Faltam ' + faltam + ' anos.');\n}",
+    text: "Para `idade = 42`, qual mensagem aparecerá na tela?",
+    options: ["Faltam 23 anos.", "Faltam 42 anos.", "Aposentado", "Faltam 18 anos."],
+    answer: "Faltam 23 anos."
+  },
+  {
+    id: 231,
+    code: "var senhaCadastrada = 'cesf2026';\nvar digitada = 'CESF2026';\nif (digitada == senhaCadastrada) {\n  alert('OK');\n} else {\n  alert('Negado');\n}",
+    text: "Considerando que JavaScript diferencia letras maiúsculas de minúsculas (*case-sensitive*), qual alerta será exibido?",
+    options: ["Negado", "OK", "cesf2026", "Erro"],
+    answer: "Negado"
+  },
+  {
+    id: 232,
+    code: "var temp = 38;\nif (temp > 37) {\n  console.log('Febre');\n}",
+    text: "Se alterarmos `temp` para `36`, o que acontecerá ao executar o código?",
+    options: [
+      "Nada será impresso no console, pois a condição é falsa e não há bloco else.",
+      "Imprimirá 'Febre' mesmo assim.",
+      "Ocorrerá erro por falta do comando else.",
+      "Imprimirá 'Normal' automaticamente."
+    ],
+    answer: "Nada será impresso no console, pois a condição é falsa e não há bloco else."
+  },
+  {
+    id: 233,
+    text: "Em uma estrutura `if (condicao) { Bloco 1 } else { Bloco 2 }`, é possível que ambos os blocos sejam executados na mesma chamada?",
+    options: [
+      "Não, pois ou a condição é verdadeira (executa Bloco 1) ou é falsa (executa Bloco 2).",
+      "Sim, sempre que a condição for igual a zero.",
+      "Sim, se não colocarmos ponto e vírgula.",
+      "Sim, quando usamos variáveis globais."
+    ],
+    answer: "Não, pois ou a condição é verdadeira (executa Bloco 1) ou é falsa (executa Bloco 2)."
+  },
+  {
+    id: 234,
+    code: "var nota = 5.5;\nif (nota >= 6.0) {\n  res = 'Aprovado';\n} else {\n  res = 'Recuperação';\n}",
+    text: "Qual será o conteúdo da variável `res` após a execução?",
+    options: ["Recuperação", "Aprovado", "5.5", "undefined"],
+    answer: "Recuperação"
+  },
+  {
+    id: 235,
+    code: "var saldo = 50;\nvar compra = 50;\nif (saldo >= compra) {\n  console.log('Compra autorizada');\n} else {\n  console.log('Saldo insuficiente');\n}",
+    text: "Qual saída será produzida?",
+    options: ["Compra autorizada", "Saldo insuficiente", "0", "false"],
+    answer: "Compra autorizada"
+  },
+  {
+    id: 236,
+    text: "Qual condição testa corretamente se um número armazenado em `n` é maior que 100?",
+    options: ["if (n > 100)", "if (n < 100)", "if (n = 100)", "if (100 > n)"],
+    answer: "if (n > 100)"
+  },
+  {
+    id: 237,
+    code: "var velocidade = 85;\nif (velocidade > 80) {\n  alert('Multado!');\n} else {\n  alert('Dentro do limite');\n}",
+    text: "Qual mensagem será exibida para `velocidade = 85`?",
+    options: ["Multado!", "Dentro do limite", "85", "Nenhuma"],
+    answer: "Multado!"
+  },
+  {
+    id: 238,
+    text: "No comando `if (condicao)`, onde a condição lógica deve ser escrita?",
+    options: ["Entre parênteses ( )", "Entre chaves { }", "Entre colchetes [ ]", "Após a palavra else"],
+    answer: "Entre parênteses ( )"
+  },
+  {
+    id: 239,
+    code: "var ativo = false;\nif (ativo == true) {\n  console.log('Ligado');\n} else {\n  console.log('Desligado');\n}",
+    text: "O que será impresso no console?",
+    options: ["Desligado", "Ligado", "true", "false"],
+    answer: "Desligado"
+  },
+
+  // --- BLOCO 4: ESTRUTURAS ANINHADAS E DESAFIOS DA AULA 11 (40 a 50) ---
+  {
+    id: 240,
+    code: "var idade = 15;\nif (idade < 16) {\n  alert('Não vota');\n} else {\n  if (idade < 18) {\n    alert('Voto facultativo');\n  } else {\n    if (idade > 65) {\n      alert('Voto facultativo');\n    } else {\n      alert('Voto obrigatório');\n    }\n  }\n}",
+    text: "Na regra eleitoral da Aula 11, qual alerta será exibido para `idade = 15`?",
+    options: ["Não vota", "Voto facultativo", "Voto obrigatório", "Nenhum alerta"],
+    answer: "Não vota"
+  },
+  {
+    id: 241,
+    code: "var idade = 18;\nif (idade < 16) {\n  alert('Não vota');\n} else {\n  if (idade < 18) {\n    alert('Voto facultativo');\n  } else {\n    if (idade > 65) {\n      alert('Voto facultativo');\n    } else {\n      alert('Voto obrigatório');\n    }\n  }\n}",
+    text: "Para uma pessoa que acabou de completar `idade = 18`, qual alerta o algoritmo da Aula 11 exibe?",
+    options: ["Voto obrigatório", "Voto facultativo", "Não vota", "Erro de lógica"],
+    answer: "Voto obrigatório"
+  },
+  {
+    id: 242,
+    code: "var idade = 72;\nif (idade < 16) {\n  alert('Não vota');\n} else {\n  if (idade < 18) {\n    alert('Voto facultativo');\n  } else {\n    if (idade > 65) {\n      alert('Voto facultativo');\n    } else {\n      alert('Voto obrigatório');\n    }\n  }\n}",
+    text: "Para um idoso com `idade = 72`, qual é o resultado exibido pelo código?",
+    options: ["Voto facultativo", "Voto obrigatório", "Não vota", "undefined"],
+    answer: "Voto facultativo"
+  },
+  {
+    id: 243,
+    code: "var num = 0;\nif (num > 0) {\n  alert('Positivo');\n} else {\n  if (num < 0) {\n    alert('Negativo');\n  } else {\n    alert('Nulo');\n  }\n}",
+    text: "No desafio `positividade.html` (Aula 11), por que o `0` cai no último `else` ('Nulo')?",
+    options: [
+      "Porque 0 não é maior que 0 (falso no 1º if) e também não é menor que 0 (falso no 2º if).",
+      "Porque o JavaScript não reconhece o número zero.",
+      "Porque o comando alert() só aceita textos positivos.",
+      "Porque o operador '>' ignora números pares."
+    ],
+    answer: "Porque 0 não é maior que 0 (falso no 1º if) e também não é menor que 0 (falso no 2º if)."
+  },
+  {
+    id: 244,
+    code: "var num = -14;\nif (num > 0) {\n  alert('Positivo');\n} else {\n  if (num < 0) {\n    alert('Negativo');\n  } else {\n    alert('Nulo');\n  }\n}",
+    text: "Se o usuário digitar `-14`, qual saída será exibida?",
+    options: ["Negativo", "Positivo", "Nulo", "-14"],
+    answer: "Negativo"
+  },
+  {
+    id: 245,
+    code: "var n1 = 30;\nvar n2 = 30;\nif (n1 > n2) {\n  alert('O primeiro é maior');\n} else {\n  if (n1 < n2) {\n    alert('O segundo é maior');\n  } else {\n    alert('Os dois são iguais');\n  }\n}",
+    text: "No desafio `comparacao.html` (Aula 11), com `n1 = 30` e `n2 = 30`, qual mensagem será exibida?",
+    options: ["Os dois são iguais", "O primeiro é maior", "O segundo é maior", "Nenhuma mensagem"],
+    answer: "Os dois são iguais"
+  },
+  {
+    id: 246,
+    code: "var n1 = 12;\nvar n2 = 45;\nif (n1 > n2) {\n  alert('O primeiro é maior');\n} else {\n  if (n1 < n2) {\n    alert('O segundo é maior');\n  } else {\n    alert('Os dois são iguais');\n  }\n}",
+    text: "Com `n1 = 12` e `n2 = 45`, qual alerta aparecerá na tela?",
+    options: ["O segundo é maior", "O primeiro é maior", "Os dois são iguais", "false"],
+    answer: "O segundo é maior"
+  },
+  {
+    id: 247,
+    text: "Por que precisamos de estruturas condicionais aninhadas (um `if/else` dentro de outro `else`) nos problemas da Aula 11?",
+    options: [
+      "Porque há 3 ou mais cenários possíveis (ex.: Positivo, Negativo ou Nulo), e um único if/else simples decide apenas entre 2 caminhos.",
+      "Porque o JavaScript só permite 10 linhas por arquivo.",
+      "Para transformar variáveis numéricas em strings automaticamente.",
+      "Porque o navegador bloqueia programas sem aninhamento."
+    ],
+    answer: "Porque há 3 ou mais cenários possíveis (ex.: Positivo, Negativo ou Nulo), e um único if/else simples decide apenas entre 2 caminhos."
+  },
+  {
+    id: 248,
+    text: "Qual é o principal risco de programar vários `if / else` aninhados sem indentação (recuo de espaços/Tab)?",
+    options: [
+      "Perder a referência visual de qual `else` pertence a qual `if` e esquecer de fechar alguma chave `}`.",
+      "Aumentar o consumo de bateria do monitor.",
+      "Mudar a cor de fundo da página HTML.",
+      "Converter todos os números em booleanos."
+    ],
+    answer: "Perder a referência visual de qual `else` pertence a qual `if` e esquecer de fechar alguma chave `}`."
+  },
+  {
+    id: 249,
+    code: "var media = 8.5;\nif (media >= 9) {\n  console.log('Conceito A');\n} else {\n  if (media >= 7) {\n    console.log('Conceito B');\n  } else {\n    console.log('Conceito C');\n  }\n}",
+    text: "Com `media = 8.5`, o que será impresso no console?",
+    options: ["Conceito B", "Conceito A", "Conceito C", "Conceito A e B"],
+    answer: "Conceito B"
+  },
+  {
+    id: 250,
+    code: "var x = 10;\nif (x > 20) {\n  console.log('Bloco 1');\n} else {\n  if (x > 5) {\n    console.log('Bloco 2');\n  } else {\n    console.log('Bloco 3');\n  }\n}",
+    text: "Qual bloco será executado quando `x = 10`?",
+    options: ["Bloco 2", "Bloco 1", "Bloco 3", "Nenhum bloco"],
+    answer: "Bloco 2"
+  }
+];
+
 // Variáveis Globais
 let selectedStudent = "";
-let currentExamMode = ""; // "P1", "REC" ou "P2"
+let currentExamMode = ""; // "P1", "REC", "P2" ou "REC_P2"
 let selectedQuestions = [];
 let focusLossCount = 0;
 let consolidatedRows = [];
+let examGraceUntil = 0;
 
 // ==========================================
 // FUNÇÕES DE NORMALIZAÇÃO E BUSCA
@@ -185,16 +589,31 @@ function findStudentRecord(dataObj, targetStudentName) {
   return null;
 }
 
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 // ==========================================
 // 4. MÓDULO DE SEGURANÇA E ANTI-COLA
 // ==========================================
 function applySecurityMeasures() {
   document.addEventListener("contextmenu", (e) => {
-    e.preventDefault();
-    alert("O clique com o botão direito está desativado durante a avaliação.");
+    const cardQuiz = document.getElementById("cardQuiz");
+    if (cardQuiz && cardQuiz.style.display !== "none") {
+      e.preventDefault();
+      alert("O clique com o botão direito está desativado durante a avaliação.");
+    }
   });
 
   document.addEventListener("keydown", (e) => {
+    const cardQuiz = document.getElementById("cardQuiz");
+    if (!cardQuiz || cardQuiz.style.display === "none") return;
+
     if (e.key === "PrintScreen" || e.keyCode === 44) {
       e.preventDefault();
       alert("Capturas de tela não são permitidas nesta avaliação.");
@@ -202,7 +621,8 @@ function applySecurityMeasures() {
     }
 
     if (
-      (e.ctrlKey && (e.key === "c" || e.key === "C" || e.key === "u" || e.key === "U" || e.key === "p" || e.key === "P")) ||
+      (e.ctrlKey && (e.key === "c" || e.key === "C" || e.key === "u" || e.key === "U" || e.key === "p" || e.key === "P" || e.key === "a" || e.key === "A")) ||
+      (e.ctrlKey && e.shiftKey && ["i", "I", "j", "J", "c", "C"].includes(e.key)) ||
       e.key === "F12"
     ) {
       e.preventDefault();
@@ -214,19 +634,36 @@ function applySecurityMeasures() {
   document.addEventListener("visibilitychange", () => {
     const cardQuiz = document.getElementById("cardQuiz");
     if (cardQuiz && cardQuiz.style.display !== "none") {
+      if (Date.now() < examGraceUntil) return;
+
       if (document.hidden) {
         focusLossCount++;
         cardQuiz.classList.add("blur-protection");
       } else {
         cardQuiz.classList.remove("blur-protection");
-        alert(`ATENÇÃO ${selectedStudent}!\nVocê saiu da aba da prova ${focusLossCount} vez(es).\nLembre-se de que a troca de abas é registrada.`);
+        if (currentExamMode === "REC_P2" && focusLossCount >= 3) {
+          alert(`🚨 LIMITE DE INFRAÇÕES ATINGIDO (${focusLossCount}/3)!\n\nSua Recuperação da Prova 2 foi encerrada e enviada automaticamente com as respostas marcadas até o momento.`);
+          submitQuizAuto();
+        } else {
+          examGraceUntil = Date.now() + 1200;
+          alert(`⚠️ ATENÇÃO ${selectedStudent}!\nVocê saiu da aba da prova ${focusLossCount} vez(es).\n${currentExamMode === "REC_P2" ? "Na 3ª saída de aba, a prova será encerrada e enviada automaticamente!" : "Lembre-se de que a troca de abas é registrada."}`);
+        }
       }
     }
   });
 
-  document.addEventListener("copy", (e) => e.preventDefault());
-  document.addEventListener("cut", (e) => e.preventDefault());
-  document.addEventListener("paste", (e) => e.preventDefault());
+  document.addEventListener("copy", (e) => {
+    const cardQuiz = document.getElementById("cardQuiz");
+    if (cardQuiz && cardQuiz.style.display !== "none") e.preventDefault();
+  });
+  document.addEventListener("cut", (e) => {
+    const cardQuiz = document.getElementById("cardQuiz");
+    if (cardQuiz && cardQuiz.style.display !== "none") e.preventDefault();
+  });
+  document.addEventListener("paste", (e) => {
+    const cardQuiz = document.getElementById("cardQuiz");
+    if (cardQuiz && cardQuiz.style.display !== "none") e.preventDefault();
+  });
 }
 
 // ==========================================
@@ -244,7 +681,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // ==========================================
-// 6. LÓGICA DO ESTUDANTE (PROVA 1, RECUPERAÇÃO E PROVA 2)
+// 6. LÓGICA DO ESTUDANTE (PROVA 1, REC 1, PROVA 2 E RECUPERAÇÃO PROVA 2)
 // ==========================================
 function initStudentPage() {
   const select = document.getElementById("studentSelect");
@@ -255,6 +692,9 @@ function initStudentPage() {
     opt.textContent = student;
     select.appendChild(opt);
   });
+
+  // Injeta dinamicamente o card da Recuperação da Prova 2 no dashboard do aluno
+  ensureRecP2Box();
 
   select.addEventListener("change", renderStudentDashboard);
 
@@ -276,6 +716,17 @@ function initStudentPage() {
   });
 }
 
+function ensureRecP2Box() {
+  const boxP2 = document.getElementById("boxProva2");
+  if (!boxP2 || document.getElementById("boxRecP2")) return;
+
+  const boxRecP2 = document.createElement("div");
+  boxRecP2.id = "boxRecP2";
+  boxRecP2.className = "exam-option-box";
+  boxRecP2.style.borderLeftColor = "#8e44ad";
+  boxP2.parentNode.appendChild(boxRecP2);
+}
+
 async function renderStudentDashboard() {
   const select = document.getElementById("studentSelect");
   const dashboard = document.getElementById("studentDashboard");
@@ -286,27 +737,33 @@ async function renderStudentDashboard() {
     return;
   }
 
+  ensureRecP2Box();
+
   dashboard.style.display = "block";
   document.getElementById("dashboardTitle").textContent = `Situação de: ${selectedStudent}`;
 
   const boxP1 = document.getElementById("boxProva1");
   const boxRec = document.getElementById("boxRec");
   const boxP2 = document.getElementById("boxProva2");
+  const boxRecP2 = document.getElementById("boxRecP2");
 
   boxP1.innerHTML = "<p>Consultando banco de dados...</p>";
   boxRec.innerHTML = "";
   boxP2.innerHTML = "";
+  if (boxRecP2) boxRecP2.innerHTML = "";
 
   try {
-    const [dataP1, dataRec, dataP2] = await Promise.all([
+    const [dataP1, dataRec, dataP2, dataRecP2] = await Promise.all([
       dbGet("evaluations"),
       dbGet("evaluations_rec"),
-      dbGet("evaluations_p2")
+      dbGet("evaluations_p2"),
+      dbGet("evaluations_rec_p2")
     ]);
 
     const recP1 = findStudentRecord(dataP1, selectedStudent);
     const recRecuperacao = findStudentRecord(dataRec, selectedStudent);
     const recP2 = findStudentRecord(dataP2, selectedStudent);
+    const recRecuperacaoP2 = findStudentRecord(dataRecP2, selectedStudent);
 
     // --- 1. BLOCO PROVA 1 ---
     if (recP1 && recP1.score !== undefined) {
@@ -351,7 +808,7 @@ async function renderStudentDashboard() {
           <h4>2. Recuperação da Prova 1 (25 questões)</h4>
           <p>Sorteio de 25 questões do banco da Prova 1 (Vale até 5,0 pontos - 0,2 cada).</p>
         </div>
-        <button class="btn-action" id="btnStartRec">Realizar Recuperação</button>
+        <button class="btn-action" id="btnStartRec">Realizar Recuperação P1</button>
       `;
       document.getElementById("btnStartRec").addEventListener("click", () => startQuiz("REC"));
     }
@@ -369,11 +826,39 @@ async function renderStudentDashboard() {
       boxP2.innerHTML = `
         <div class="exam-option-info">
           <h4>3. Prova 2 - Aulas 09, 10, 11 e JS (15 questões)</h4>
-          <p>Nova avaliação objetiva (Vale até 3,0 pontos - 0,2 cada).</p>
+          <p>Avaliação objetiva (Vale até 3,0 pontos - 0,2 cada).</p>
         </div>
         <button class="btn-action" id="btnStartP2">Realizar Prova 2</button>
       `;
       document.getElementById("btnStartP2").addEventListener("click", () => startQuiz("P2"));
+    }
+
+    // --- 4. BLOCO RECUPERAÇÃO DA PROVA 2 (25 QUESTÕES - VALE 5,0) ---
+    if (!recP2) {
+      boxRecP2.innerHTML = `
+        <div class="exam-option-info">
+          <h4>4. Recuperação da Prova 2 — Conteúdo Completo (25 questões)</h4>
+          <p>🔒 Disponível após concluir a Prova 2.</p>
+        </div>
+        <span style="color: #7f8c8d;">Bloqueada</span>
+      `;
+    } else if (recRecuperacaoP2 && recRecuperacaoP2.score !== undefined) {
+      boxRecP2.innerHTML = `
+        <div class="exam-option-info">
+          <h4>4. Recuperação da Prova 2 — Conteúdo Completo (25 questões)</h4>
+          <p>✅ Concluída | Nota obtida: <strong>${Number(recRecuperacaoP2.score).toFixed(1)}</strong> / 5,0 (${recRecuperacaoP2.correctAnswers || 0}/25 acertos)</p>
+        </div>
+        <span style="color: #27ae60; font-weight: 600;">Realizada</span>
+      `;
+    } else {
+      boxRecP2.innerHTML = `
+        <div class="exam-option-info">
+          <h4>4. Recuperação da Prova 2 — Conteúdo Completo (25 questões)</h4>
+          <p>Sorteio de <strong>25 questões</strong> sobre Operadores Relacionais, DOM/Inputs, parseInt, if/else e Aninhamento (Vale até <strong>5,0 pontos</strong> — 0,2 cada). ⚠️ Máx. 3 saídas de aba.</p>
+        </div>
+        <button class="btn-action" id="btnStartRecP2" style="background-color: #8e44ad;">Realizar Recuperação P2</button>
+      `;
+      document.getElementById("btnStartRecP2").addEventListener("click", () => startQuiz("REC_P2"));
     }
 
   } catch (err) {
@@ -383,20 +868,36 @@ async function renderStudentDashboard() {
 }
 
 function startQuiz(mode) {
+  if (mode === "REC_P2") {
+    const ok = confirm(
+      `Olá, ${selectedStudent}!\n\n` +
+      `Você vai iniciar a Recuperação da Prova 2 (25 questões, valor 5,0 pontos).\n\n` +
+      `REGRAS:\n` +
+      `• Não saia desta aba durante a prova.\n` +
+      `• Ao atingir 3 saídas de aba, a prova será encerrada e enviada automaticamente.\n\n` +
+      `Deseja iniciar agora?`
+    );
+    if (!ok) return;
+  }
+
   currentExamMode = mode;
   focusLossCount = 0;
+  examGraceUntil = Date.now() + 2000;
 
   let titleText = "";
 
   if (mode === "P1") {
-    selectedQuestions = [...questionBankP1].sort(() => 0.5 - Math.random()).slice(0, 15);
+    selectedQuestions = shuffleArray(questionBankP1).slice(0, 15);
     titleText = "Prova 1 (2ª Chamada) - 15 Questões (Vale 3,0)";
   } else if (mode === "REC") {
-    selectedQuestions = [...questionBankP1].sort(() => 0.5 - Math.random()).slice(0, 25);
+    selectedQuestions = shuffleArray(questionBankP1).slice(0, 25);
     titleText = "Recuperação da Prova 1 - 25 Questões (Vale 5,0)";
   } else if (mode === "P2") {
-    selectedQuestions = [...questionBankP2].sort(() => 0.5 - Math.random()).slice(0, 15);
+    selectedQuestions = shuffleArray(questionBankP2).slice(0, 15);
     titleText = "Prova 2 (JS Básico) - 15 Questões (Vale 3,0)";
+  } else if (mode === "REC_P2") {
+    selectedQuestions = shuffleArray(questionBankRecP2).slice(0, 25);
+    titleText = "Recuperação da Prova 2 — 25 Questões (Vale 5,0 pontos | 0,2 cada)";
   }
 
   renderQuestions();
@@ -408,27 +909,35 @@ function startQuiz(mode) {
   window.scrollTo(0, 0);
 }
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 function renderQuestions() {
   const container = document.getElementById("questionsContainer");
   container.innerHTML = "";
 
   selectedQuestions.forEach((q, index) => {
-    const shuffledOptions = [...q.options].sort(() => 0.5 - Math.random());
+    const shuffledOptions = shuffleArray(q.options);
 
     const qDiv = document.createElement("div");
     qDiv.className = "card question-card";
 
-    let codeHTML = q.code ? `<div class="code-block">${q.code}</div>` : "";
+    let codeHTML = q.code ? `<div class="code-block">${escapeHtml(q.code)}</div>` : "";
 
     let optionsHTML = shuffledOptions.map(opt => `
       <label class="option-label">
-        <input type="radio" name="q_${index}" value="${opt}" required>
-        <span>${opt}</span>
+        <input type="radio" name="q_${index}" value="${escapeHtml(opt)}" required>
+        <span>${escapeHtml(opt)}</span>
       </label>
     `).join("");
 
     qDiv.innerHTML = `
-      <div class="question-title">${index + 1}. ${q.text}</div>
+      <div class="question-title">${index + 1}. ${escapeHtml(q.text)}</div>
       ${codeHTML}
       <div class="options-group">${optionsHTML}</div>
     `;
@@ -439,7 +948,14 @@ function renderQuestions() {
 
 async function submitQuiz(e) {
   e.preventDefault();
+  await processQuizSubmission(false);
+}
 
+async function submitQuizAuto() {
+  await processQuizSubmission(true);
+}
+
+async function processQuizSubmission(isAutoSubmit) {
   let correctCount = 0;
   const totalQ = selectedQuestions.length;
 
@@ -461,6 +977,7 @@ async function submitQuiz(e) {
     correctAnswers: correctCount,
     totalQuestions: totalQ,
     tabSwitches: focusLossCount,
+    autoSubmitted: isAutoSubmit,
     timestamp: now.toISOString(),
     formattedDate: now.toLocaleDateString("pt-BR") + " " + now.toLocaleTimeString("pt-BR")
   };
@@ -468,11 +985,16 @@ async function submitQuiz(e) {
   let targetPath = "evaluations";
   if (currentExamMode === "REC") targetPath = "evaluations_rec";
   if (currentExamMode === "P2") targetPath = "evaluations_p2";
+  if (currentExamMode === "REC_P2") targetPath = "evaluations_rec_p2";
 
   try {
     await dbPut(`${targetPath}/${studentKey}`, record);
     document.getElementById("cardQuiz").style.display = "none";
-    document.getElementById("cardSuccess").style.display = "block";
+    const cardSuccess = document.getElementById("cardSuccess");
+    cardSuccess.style.display = "block";
+    cardSuccess.querySelector("p").innerHTML =
+      `Suas respostas foram gravadas com sucesso no sistema.<br><br>` +
+      `<strong>Nota obtida: ${finalScore.toFixed(1)}</strong> (${correctCount} de ${totalQ} acertos)`;
     window.scrollTo(0, 0);
   } catch (err) {
     console.error(err);
@@ -481,7 +1003,7 @@ async function submitQuiz(e) {
 }
 
 // ==========================================
-// 7. LÓGICA DO PAINEL ADMIN (CONSOLIDADO 1DS + IMPORTAÇÃO CSV)
+// 7. LÓGICA DO PAINEL ADMIN (CONSOLIDADO 1DS + REC P2 + RESET INDIVIDUAL)
 // ==========================================
 function initAdminPage() {
   document.getElementById("btnExit").addEventListener("click", () => {
@@ -502,8 +1024,43 @@ function initAdminPage() {
     fileInput.addEventListener("change", handleCSVUpload);
   }
 
+  ensureAdminExtraColumns();
   loadAdminData();
 }
+
+function ensureAdminExtraColumns() {
+  const headerRow = document.querySelector("#adminTable thead tr");
+  if (!headerRow || document.getElementById("thRecP2")) return;
+
+  const thRecP2 = document.createElement("th");
+  thRecP2.id = "thRecP2";
+  thRecP2.textContent = "Rec. Prova 2 (máx 5,0)";
+
+  const thFinalP2 = document.createElement("th");
+  thFinalP2.id = "thFinalP2";
+  thFinalP2.textContent = "Nota Final P2";
+
+  headerRow.appendChild(thRecP2);
+  headerRow.appendChild(thFinalP2);
+}
+
+window.resetSingleAttempt = async function(nodePath, labelName, studentName) {
+  const studentKey = makeFirebaseKey(studentName);
+  const ok = confirm(
+    `Deseja resetar a tentativa de "${labelName}" do(a) estudante:\n\n` +
+    `👉 ${studentName}\n\n` +
+    `Após confirmar, a avaliação será liberada imediatamente para este estudante.`
+  );
+  if (!ok) return;
+
+  try {
+    await dbDelete(`${nodePath}/${studentKey}`);
+    alert(`Tentativa de ${labelName} de ${studentName} resetada com sucesso!`);
+    loadAdminData();
+  } catch (err) {
+    alert("Erro ao resetar tentativa: " + err.message);
+  }
+};
 
 async function handleCSVUpload(event) {
   const file = event.target.files[0];
@@ -562,24 +1119,28 @@ async function handleCSVUpload(event) {
 }
 
 async function loadAdminData() {
+  ensureAdminExtraColumns();
+
   try {
-    const [dataP1, dataRec, dataP2] = await Promise.all([
+    const [dataP1, dataRec, dataP2, dataRecP2] = await Promise.all([
       dbGet("evaluations"),
       dbGet("evaluations_rec"),
-      dbGet("evaluations_p2")
+      dbGet("evaluations_p2"),
+      dbGet("evaluations_rec_p2")
     ]);
 
     const tbody = document.querySelector("#adminTable tbody");
     tbody.innerHTML = "";
     consolidatedRows = [];
 
-    let countP1 = 0, countRec = 0, countP2 = 0;
+    let countP1 = 0, countRec = 0, countP2 = 0, countRecP2 = 0;
     let scoresP2 = [];
 
     studentList.forEach(student => {
       const r1 = findStudentRecord(dataP1, student);
       const rRec = findStudentRecord(dataRec, student);
       const r2 = findStudentRecord(dataP2, student);
+      const rRecP2 = findStudentRecord(dataRecP2, student);
 
       if (r1) countP1++;
       if (rRec) countRec++;
@@ -587,15 +1148,22 @@ async function loadAdminData() {
         countP2++;
         scoresP2.push(Number(r2.score));
       }
+      if (rRecP2) countRecP2++;
 
       const s1 = r1 && r1.score !== undefined ? Number(r1.score) : null;
       const sRec = rRec && rRec.score !== undefined ? Number(rRec.score) : null;
       const s2 = r2 && r2.score !== undefined ? Number(r2.score) : null;
+      const sRecP2 = rRecP2 && rRecP2.score !== undefined ? Number(rRecP2.score) : null;
 
       let finalP1 = null;
       if (s1 !== null && sRec !== null) finalP1 = Math.max(s1, sRec);
       else if (s1 !== null) finalP1 = s1;
       else if (sRec !== null) finalP1 = sRec;
+
+      let finalP2 = null;
+      if (s2 !== null && sRecP2 !== null) finalP2 = Math.max(s2, sRecP2);
+      else if (s2 !== null) finalP2 = s2;
+      else if (sRecP2 !== null) finalP2 = sRecP2;
 
       const row = {
         studentName: student,
@@ -603,19 +1171,34 @@ async function loadAdminData() {
         rec: sRec !== null ? sRec.toFixed(1) : "-",
         finalP1: finalP1 !== null ? finalP1.toFixed(1) : "-",
         p2: s2 !== null ? s2.toFixed(1) : "-",
+        recP2: sRecP2 !== null ? sRecP2.toFixed(1) : "-",
+        finalP2: finalP2 !== null ? finalP2.toFixed(1) : "-",
         tabsRec: rRec ? (rRec.tabSwitches || 0) : 0,
-        tabsP2: r2 ? (r2.tabSwitches || 0) : 0
+        tabsP2: r2 ? (r2.tabSwitches || 0) : 0,
+        tabsRecP2: rRecP2 ? (rRecP2.tabSwitches || 0) : 0
       };
 
       consolidatedRows.push(row);
+
+      const safeName = student.replace(/'/g, "\\'");
+
+      const recP1Cell = sRec !== null
+        ? `${row.rec} ${row.tabsRec > 0 ? `<small style="color:#c0392b;">(${row.tabsRec}x)</small>` : ""} <button type="button" onclick="resetSingleAttempt('evaluations_rec', 'Recuperação P1', '${safeName}')" title="Resetar Rec. P1" style="background:#e67e22; color:#fff; border:none; border-radius:4px; padding:2px 6px; font-size:0.72rem; cursor:pointer;">🔄</button>`
+        : "-";
+
+      const recP2Cell = sRecP2 !== null
+        ? `${row.recP2} ${row.tabsRecP2 > 0 ? `<small style="color:#c0392b;">(${row.tabsRecP2}x)</small>` : ""} <button type="button" onclick="resetSingleAttempt('evaluations_rec_p2', 'Recuperação P2', '${safeName}')" title="Resetar Rec. P2" style="background:#8e44ad; color:#fff; border:none; border-radius:4px; padding:2px 6px; font-size:0.72rem; cursor:pointer;">🔄 Resetar</button>`
+        : "-";
 
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td><strong>${row.studentName}</strong></td>
         <td>${row.p1}</td>
-        <td>${row.rec} ${row.tabsRec > 0 ? `<small style="color:#c0392b;">(${row.tabsRec}x aba)</small>` : ""}</td>
+        <td>${recP1Cell}</td>
         <td><strong>${row.finalP1}</strong></td>
         <td>${row.p2} ${row.tabsP2 > 0 ? `<small style="color:#c0392b;">(${row.tabsP2}x aba)</small>` : ""}</td>
+        <td>${recP2Cell}</td>
+        <td><strong style="color:var(--primary-color);">${row.finalP2}</strong></td>
       `;
       tbody.appendChild(tr);
     });
@@ -626,7 +1209,7 @@ async function loadAdminData() {
 
     if (scoresP2.length > 0) {
       const avgP2 = (scoresP2.reduce((a, b) => a + b, 0) / scoresP2.length).toFixed(1);
-      document.getElementById("mAverageP2").textContent = avgP2;
+      document.getElementById("mAverageP2").textContent = `${avgP2} (${countRecP2} Rec2)`;
     } else {
       document.getElementById("mAverageP2").textContent = "0.0";
     }
@@ -640,10 +1223,10 @@ function exportToCSV() {
   if (consolidatedRows.length === 0) return;
 
   let csvContent = "\uFEFF";
-  csvContent += "Estudante;Prova 1;Recuperacao P1 (max 5.0);Nota Final P1;Prova 2 (max 3.0)\n";
+  csvContent += "Estudante;Prova 1;Recuperacao P1 (max 5.0);Nota Final P1;Prova 2 (max 3.0);Recuperacao P2 (max 5.0);Nota Final P2\n";
 
   consolidatedRows.forEach(r => {
-    csvContent += `"${r.studentName}";"${r.p1}";"${r.rec}";"${r.finalP1}";"${r.p2}"\n`;
+    csvContent += `"${r.studentName}";"${r.p1}";"${r.rec}";"${r.finalP1}";"${r.p2}";"${r.recP2}";"${r.finalP2}"\n`;
   });
 
   const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
@@ -657,13 +1240,22 @@ function exportToCSV() {
 }
 
 async function resetDatabase() {
-  const choice = prompt("Qual etapa deseja resetar?\nDigite 1 para Recuperação (evaluations_rec)\nDigite 2 para Prova 2 (evaluations_p2)\n(As notas da 1ª chamada original não serão apagadas)");
+  const choice = prompt(
+    "Qual etapa deseja resetar?\n" +
+    "Digite 1 para Recuperação da Prova 1 (evaluations_rec)\n" +
+    "Digite 2 para Prova 2 (evaluations_p2)\n" +
+    "Digite 3 para Recuperação da Prova 2 (evaluations_rec_p2)\n" +
+    "(As demais notas não serão apagadas)"
+  );
   
-  if (choice !== "1" && choice !== "2") return;
+  if (choice !== "1" && choice !== "2" && choice !== "3") return;
 
   const confirmPass = prompt("Digite a senha do admin para confirmar a exclusão:");
   if (confirmPass === "masaju1820") {
-    const node = choice === "1" ? "evaluations_rec" : "evaluations_p2";
+    let node = "evaluations_rec";
+    if (choice === "2") node = "evaluations_p2";
+    if (choice === "3") node = "evaluations_rec_p2";
+
     try {
       await dbDelete(node);
       alert("Registros apagados com sucesso!");
